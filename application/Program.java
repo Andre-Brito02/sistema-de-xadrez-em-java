@@ -37,6 +37,11 @@ public class Program {
                 if(capturedPiece != null){
                     captured.add(capturedPiece);
                 }
+
+                if(chessMatch.getPromoted() != null){
+                    String type = IO.readln("Enter piece for promotion (B/N/R/Q): ");
+                    chessMatch.replacePromotedPiece(type);
+                }
             }catch (ChessException | InputMismatchException e){
                 IO.println(e.getMessage());
                 sc.nextLine();
