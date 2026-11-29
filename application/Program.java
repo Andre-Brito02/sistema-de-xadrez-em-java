@@ -5,10 +5,7 @@ import chess.ChessMatch;
 import chess.ChessPiece;
 import chess.ChessPosition;
 
-import java.util.ArrayList;
-import java.util.InputMismatchException;
-import java.util.List;
-import java.util.Scanner;
+import java.util.*;
 
 public class Program {
     static void main() {
@@ -39,7 +36,10 @@ public class Program {
                 }
 
                 if(chessMatch.getPromoted() != null){
-                    String type = IO.readln("Enter piece for promotion (B/N/R/Q): ");
+                    String type = IO.readln("Enter piece for promotion (B/N/R/Q): ").toUpperCase(Locale.ROOT);
+                    while(!type.equals("B") && !type.equals("N") && !type.equals("R") && !type.equals("Q")){
+                        type = IO.readln("Invalid value! Enter piece for promotion (B/N/R/Q): ").toUpperCase(Locale.ROOT);
+                    }
                     chessMatch.replacePromotedPiece(type);
                 }
             }catch (ChessException | InputMismatchException e){
