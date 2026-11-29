@@ -1,6 +1,6 @@
 # Sistema de jogo de xadrez em Java
 
-Projeto desenvolvido durante o curso ** Java completo Programação Orientada a Objetos + Projetos ** do professor ** Nélio Alves **.
+Projeto desenvolvido durante o curso **Java completo Programação Orientada a Objetos + Projetos** do professor **Nélio Alves**.
 
 O objetivo é construir um jogo de xadrez completo executado via terminal, aplicando boas práticas de arquitetura em camadas e pilares da Orientação a Objetos.
 
